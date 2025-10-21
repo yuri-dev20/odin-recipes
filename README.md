@@ -6,6 +6,6 @@ the steps.
 
 The images where downloaded from unsplash by the following artists
 
-Pancake - https://unsplash.com/@lukepennystan
-Chocolate Cake - https://unsplash.com/@willecholz
-Sandwich - https://unsplash.com/@eaterscollective
+- Pancake - https://unsplash.com/@lukepennystan
+- Chocolate Cake - https://unsplash.com/@willecholz
+- Sandwich - https://unsplash.com/@eaterscollective
